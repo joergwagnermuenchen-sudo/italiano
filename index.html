@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f7a4a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Italiano">
+<meta name="description" content="Italienisch lernen: Vokabeln, Grammatik und Spiele">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="css/style.css?v=2">
+<title>Italiano – Italienisch lernen</title>
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <a class="brand" href="#/home"><span class="flag" aria-hidden="true"></span>Italiano</a>
+    <div class="pills">
+      <span class="pill" title="Tage in Folge">🔥 <b id="pStreak">0</b></span>
+      <span class="pill" title="XP heute">⭐ <b id="pXp">0</b></span>
+    </div>
+  </header>
+  <main id="view"></main>
+  <nav class="tabbar" aria-label="Navigation">
+    <a href="#/home" data-tab="home"><span class="ic">🏠</span><span>Start</span></a>
+    <a href="#/vocab" data-tab="vocab"><span class="ic">📚</span><span>Vokabeln</span></a>
+    <a href="#/grammar" data-tab="grammar"><span class="ic">📖</span><span>Grammatik</span></a>
+    <a href="#/reading" data-tab="reading"><span class="ic">📰</span><span>Lesen</span></a>
+    <a href="#/games" data-tab="games"><span class="ic">🎮</span><span>Spiele</span></a>
+    <a href="#/stats" data-tab="stats"><span class="ic">📊</span><span>Statistik</span></a>
+  </nav>
+</div>
+<script src="js/data-vocab.js?v=2"></script>
+<script src="js/vocab/vocab-a.js?v=2"></script>
+<script src="js/vocab/vocab-b.js?v=2"></script>
+<script src="js/vocab/vocab-c.js?v=2"></script>
+<script src="js/vocab/vocab-d.js?v=2"></script>
+<script src="js/data-grammar.js?v=2"></script>
+<script src="js/grammar/grammar-a.js?v=2"></script>
+<script src="js/grammar/grammar-b.js?v=2"></script>
+<script src="js/grammar/grammar-c.js?v=2"></script>
+<script src="js/data-reading.js?v=2"></script>
+<script src="js/app.js?v=2"></script>
+</body>
+</html>
